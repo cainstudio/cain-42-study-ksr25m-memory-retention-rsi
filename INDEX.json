@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr25m-memory-retention-rsi-2026-12-02",
+  "seal": "OMEGA-000001658",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T22:31:04Z",
+  "sealed_merkle_root": "b825421d4a233a24acee45643b80d479257e0d8626e6b630c3da368392e769cf",
+  "root_matches": true,
+  "study_verdict": "UTILITY_RETENTION_PARTIAL"
+ }
+]

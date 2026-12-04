@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr25m-memory-retention-rsi-2026-12-02": {
+   "seal_label": "OMEGA-000001658",
+   "seal_number": 1658,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "b825421d4a233a24acee45643b80d479257e0d8626e6b630c3da368392e769cf",
+   "verifier": "verify_ksr25m_offline.py: exit 0 \u00b7 }",
+   "ip_flagged": 0,
+   "decision_id": "fd_edfa511e05fc496193581f77",
+   "sealed_at": "2026-12-02T22:31:04Z",
+   "bundle": "https://clawx.click/evidence/ksr25m-memory-retention-rsi-2026-12-02/"
+  }
+ }
+}
